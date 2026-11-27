@@ -1,0 +1,34 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('rooms', function (Blueprint $table) {
+            $table->id();
+            $table->string('room_number');
+            $table->string('name');
+            $table->enum('type', ['single', 'double', 'shared', 'family'])->default('single');
+            $table->integer('capacity')->default(1);
+            $table->decimal('price_per_night', 10, 2)->default(0);
+            $table->decimal('price_per_month', 10, 2)->default(0);
+            $table->enum('status', ['available', 'occupied', 'maintenance'])->default('available');
+            $table->text('facilities')->nullable();
+            $table->string('photo')->nullable();
+            $table->text('description')->nullable();
+            $table->integer('floor')->default(1);
+            $table->boolean('is_active')->default(true);
+            $table->timestamps();
+            $table->softDeletes();
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('rooms');
+    }
+};
