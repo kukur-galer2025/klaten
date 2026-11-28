@@ -24,7 +24,7 @@ class EnsureUserIsActive
             $request->session()->regenerateToken();
 
             return redirect()->route('login')->withErrors([
-                'email' => 'Akun Anda dinonaktifkan. Silakan hubungi pengurus Klaten Shelter 89.',
+                'email' => 'Akun Anda dinonaktifkan. Silakan hubungi pengurus Klaten Shelter.',
             ]);
         }
 

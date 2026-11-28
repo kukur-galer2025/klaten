@@ -73,7 +73,7 @@ class Member extends Model
 
     public function memberNumber(): string
     {
-        return 'KS89-'.str_pad((string) $this->id, 5, '0', STR_PAD_LEFT);
+        return 'KS-'.str_pad((string) $this->id, 5, '0', STR_PAD_LEFT);
     }
 
     public function memberTypeLabel(): string

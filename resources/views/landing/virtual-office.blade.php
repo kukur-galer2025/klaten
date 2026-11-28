@@ -37,7 +37,7 @@
 
     <section class="bg-white py-20">
         <div class="container-page grid gap-6 md:grid-cols-3">
-            @foreach ([['document', 'Dokumen jelas', 'Sertakan NIB dan NPWP bila ada. Kami membantu UMKM yang baru memulai proses legalitas.'], ['mail', 'Surat terkelola', 'Surat & paket diterima petugas, dicatat, dan Anda mendapat notifikasi.'], ['link', 'Terhubung komunitas', 'Akses jejaring pelaku usaha, mentor, dan mitra Klaten Shelter 89.']] as [$icon, $title, $desc])
+            @foreach ([['document', 'Dokumen jelas', 'Sertakan NIB dan NPWP bila ada. Kami membantu UMKM yang baru memulai proses legalitas.'], ['mail', 'Surat terkelola', 'Surat & paket diterima petugas, dicatat, dan Anda mendapat notifikasi.'], ['link', 'Terhubung komunitas', 'Akses jejaring pelaku usaha, mentor, dan mitra Klaten Shelter.']] as [$icon, $title, $desc])
                 <div class="rounded-2xl bg-cream-100 p-7">
                     <x-icon :name="$icon" class="h-7 w-7 text-gold-600" />
                     <h3 class="mt-4 font-bold text-navy-900">{{ $title }}</h3>

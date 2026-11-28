@@ -31,7 +31,7 @@
                     Rumah warga Klaten di Jakarta
                 </span>
                 <h1 class="mt-6 text-5xl font-extrabold leading-[1.05] tracking-tight text-white md:text-6xl lg:text-7xl">
-                    Klaten<br><span class="text-gold-400">Shelter 89</span>
+                    Klaten<br><span class="text-gold-400">Shelter</span>
                 </h1>
                 <p class="mt-6 text-xl font-bold text-white">Rumah Bersama · Pusat Koneksi · Pemberdayaan</p>
                 <p class="mt-4 max-w-xl text-lg leading-relaxed text-navy-200">
@@ -80,7 +80,7 @@
             <div class="max-w-3xl">
                 <p class="eyebrow">Gagasan Utama</p>
                 <h2 class="heading-lg mt-3">Bukan sekadar tempat singgah</h2>
-                <p class="lead mt-4">Klaten Shelter 89 adalah pusat layanan dan pemberdayaan bagi warga Klaten yang berada, berkegiatan, atau membangun jejaring di Jakarta.</p>
+                <p class="lead mt-4">Klaten Shelter adalah pusat layanan dan pemberdayaan bagi warga Klaten yang berada, berkegiatan, atau membangun jejaring di Jakarta.</p>
             </div>
             <div class="mt-12 grid gap-6 md:grid-cols-3">
                 @foreach ([
@@ -104,7 +104,7 @@
             <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
                 <div class="max-w-2xl">
                     <p class="eyebrow">Model Layanan</p>
-                    <h2 class="heading-lg mt-3">Lima pilar layanan Klaten Shelter 89</h2>
+                    <h2 class="heading-lg mt-3">Lima pilar layanan Klaten Shelter</h2>
                 </div>
                 <a href="{{ route('services') }}" class="btn btn-outline">Lihat semua layanan <x-icon name="arrow-right" class="h-4 w-4" /></a>
             </div>
@@ -229,7 +229,7 @@
                         </div>
                     @endforeach
                 </div>
-                <a href="{{ route('donation') }}" class="btn btn-accent mt-6 w-full"><x-icon name="heart" class="h-4 w-4" /> Dukung Klaten Shelter 89</a>
+                <a href="{{ route('donation') }}" class="btn btn-accent mt-6 w-full"><x-icon name="heart" class="h-4 w-4" /> Dukung Klaten Shelter</a>
             </div>
         </div>
     </section>

@@ -10,7 +10,7 @@
             <div class="relative flex items-start justify-between">
                 <div>
                     <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">Kartu Anggota</p>
-                    <p class="mt-1 text-sm text-navy-300">Klaten Shelter 89</p>
+                    <p class="mt-1 text-sm text-navy-300">Klaten Shelter</p>
                 </div>
                 <x-brand-mark class="h-11 w-11" />
             </div>
@@ -113,7 +113,7 @@
                 <x-rings class="-right-28 -top-28 h-[320px] w-[320px] text-white" />
                 <x-icon name="bulb" class="relative h-7 w-7 text-gold-300" />
                 <p class="relative mt-3 text-lg font-extrabold">Butuh mentor?</p>
-                <p class="relative mt-1 text-sm text-sage-100">Ajukan sesi dengan praktisi dan profesional di jejaring Klaten Shelter 89.</p>
+                <p class="relative mt-1 text-sm text-sage-100">Ajukan sesi dengan praktisi dan profesional di jejaring Klaten Shelter.</p>
                 <span class="relative mt-4 inline-flex items-center gap-1.5 text-sm font-bold">Cari mentor <x-icon name="arrow-right" class="h-4 w-4 transition group-hover:translate-x-1" /></span>
             </a>
 

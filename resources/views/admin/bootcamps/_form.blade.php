@@ -53,7 +53,7 @@
                     </div>
                 </x-field>
                 <x-field name="location" label="Lokasi" x-show="format !== 'online'">
-                    <input id="location" type="text" name="location" value="{{ old('location', $bootcamp->location ?? 'Klaten Shelter 89, Jakarta') }}" class="input">
+                    <input id="location" type="text" name="location" value="{{ old('location', $bootcamp->location ?? 'Klaten Shelter, Jakarta') }}" class="input">
                 </x-field>
                 <x-field name="meeting_link" label="Tautan meeting" x-show="format !== 'offline'">
                     <input id="meeting_link" type="url" name="meeting_link" value="{{ old('meeting_link', $bootcamp->meeting_link) }}" class="input" placeholder="https://…">

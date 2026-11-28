@@ -3,7 +3,7 @@
 @section('title', 'Layanan')
 
 @section('content')
-    <x-page-hero eyebrow="Model Layanan" title="Lima pilar layanan Klaten Shelter 89" description="Dari tempat singgah hingga panggung internasional — layanan yang saling terhubung untuk membantu warga Klaten di Jakarta bertumbuh." />
+    <x-page-hero eyebrow="Model Layanan" title="Lima pilar layanan Klaten Shelter" description="Dari tempat singgah hingga panggung internasional — layanan yang saling terhubung untuk membantu warga Klaten di Jakarta bertumbuh." />
 
     <section class="py-20">
         <div class="container-page space-y-6">

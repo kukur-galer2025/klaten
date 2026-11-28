@@ -177,7 +177,7 @@ class FinancialController extends Controller
     public function export(Request $request): StreamedResponse
     {
         $records = $this->filteredQuery($request)->with('recordedBy')->orderBy('transaction_date')->get();
-        $filename = 'keuangan-klaten-shelter-89-'.now()->format('Ymd-His').'.csv';
+        $filename = 'keuangan-klaten-shelter-'.now()->format('Ymd-His').'.csv';
 
         return response()->streamDownload(function () use ($records): void {
             $handle = fopen('php://output', 'w');

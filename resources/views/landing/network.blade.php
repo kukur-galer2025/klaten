@@ -13,7 +13,7 @@
         $user = auth()->user();
     @endphp
 
-    <x-page-hero eyebrow="Pusat Koneksi" title="Terhubung, berbagi, dan bertumbuh bersama" description="Klaten Shelter 89 mempertemukan warga, profesional, komunitas, dan dunia usaha. Manfaat yang diterima hari ini dapat menjadi kontribusi untuk generasi berikutnya.">
+    <x-page-hero eyebrow="Pusat Koneksi" title="Terhubung, berbagi, dan bertumbuh bersama" description="Klaten Shelter mempertemukan warga, profesional, komunitas, dan dunia usaha. Manfaat yang diterima hari ini dapat menjadi kontribusi untuk generasi berikutnya.">
         <a href="#gabung" class="btn btn-gold btn-lg">Bergabung ke Jejaring <x-icon name="arrow-right" class="h-4 w-4" /></a>
         <a href="{{ auth()->check() ? route('member.network.index') : route('login') }}" class="btn btn-glass btn-lg">Cari Mentor</a>
     </x-page-hero>
@@ -231,7 +231,7 @@
                         <x-field name="data_consent">
                             <label class="flex items-start gap-3 text-sm text-navy-600">
                                 <input type="checkbox" name="data_consent" value="1" class="checkbox mt-0.5" @checked(old('data_consent'))>
-                                <span>Saya menyetujui data ini digunakan pengurus Klaten Shelter 89 untuk keperluan koordinasi jejaring. <span class="text-brick-500">*</span></span>
+                                <span>Saya menyetujui data ini digunakan pengurus Klaten Shelter untuk keperluan koordinasi jejaring. <span class="text-brick-500">*</span></span>
                             </label>
                         </x-field>
                     </div>

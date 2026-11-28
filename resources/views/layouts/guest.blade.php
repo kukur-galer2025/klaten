@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>{{ $attributes->has('title') ? $attributes->get('title').' · ' : '' }}Klaten Shelter 89</title>
+    <title>{{ $attributes->has('title') ? $attributes->get('title').' · ' : '' }}Klaten Shelter</title>
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -19,7 +19,7 @@
 
             <a href="{{ route('home') }}" class="relative flex items-center gap-3">
                 <x-brand-mark class="h-11 w-11" />
-                <span class="text-lg font-extrabold">Klaten Shelter <span class="text-gold-400">89</span></span>
+                <span class="text-lg font-extrabold">Klaten <span class="text-gold-400">Shelter</span></span>
             </a>
 
             <div class="relative max-w-md">
@@ -45,7 +45,7 @@
             <div class="flex items-center justify-between px-6 py-5 sm:px-10">
                 <a href="{{ route('home') }}" class="flex items-center gap-2 lg:invisible">
                     <x-brand-mark class="h-9 w-9" />
-                    <span class="text-sm font-extrabold text-navy-900">Klaten Shelter <span class="text-brick-500">89</span></span>
+                    <span class="text-sm font-extrabold text-navy-900">Klaten <span class="text-brick-500">Shelter</span></span>
                 </a>
                 <a href="{{ route('home') }}" class="flex items-center gap-1.5 text-sm font-semibold text-navy-500 hover:text-navy-900">
                     <x-icon name="arrow-left" class="h-4 w-4" /> Beranda

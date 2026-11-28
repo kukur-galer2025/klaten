@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <meta name="description" content="@yield('description', 'Klaten Shelter 89 — rumah bersama, pusat koneksi, dan pemberdayaan warga Klaten di Jakarta.')">
-    <title>@yield('title', 'Beranda') · Klaten Shelter 89</title>
+    <meta name="description" content="@yield('description', 'Klaten Shelter — rumah bersama, pusat koneksi, dan pemberdayaan warga Klaten di Jakarta.')">
+    <title>@yield('title', 'Beranda') · Klaten Shelter</title>
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -38,7 +38,7 @@
             <a href="{{ route('home') }}" class="flex items-center gap-3">
                 <x-brand-mark class="h-10 w-10" />
                 <div class="leading-tight">
-                    <div class="text-[15px] font-extrabold tracking-tight text-navy-900">Klaten Shelter <span class="text-brick-500">89</span></div>
+                    <div class="text-[15px] font-extrabold tracking-tight text-navy-900">Klaten <span class="text-brick-500">Shelter</span></div>
                     <div class="hidden text-[11px] font-medium text-navy-400 sm:block">Rumah Bersama · Pusat Koneksi</div>
                 </div>
             </a>
@@ -131,7 +131,7 @@
                     <div class="flex items-center gap-3">
                         <x-brand-mark class="h-12 w-12" />
                         <div>
-                            <div class="text-lg font-extrabold text-white">Klaten Shelter <span class="text-gold-400">89</span></div>
+                            <div class="text-lg font-extrabold text-white">Klaten <span class="text-gold-400">Shelter</span></div>
                             <div class="text-xs text-navy-300">Rumah Bersama · Pusat Koneksi · Pemberdayaan</div>
                         </div>
                     </div>
@@ -176,7 +176,7 @@
             </div>
 
             <div class="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-navy-400 md:flex-row">
-                <p>© {{ date('Y') }} Klaten Shelter 89. Dikelola dengan semangat gotong royong.</p>
+                <p>© {{ date('Y') }} Klaten Shelter. Dikelola dengan semangat gotong royong.</p>
                 <p>Dari Klaten untuk Indonesia</p>
             </div>
         </div>

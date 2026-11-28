@@ -44,7 +44,7 @@
                             <input id="scheduled_at" type="datetime-local" name="scheduled_at" value="{{ old('scheduled_at', $session->scheduled_at?->format('Y-m-d\TH:i') ?? ($session->preferred_date ? $session->preferred_date->format('Y-m-d').'T19:00' : '')) }}" required class="input">
                         </x-field>
                         <x-field name="location" :label="$session->format === 'online' ? 'Tautan meeting' : 'Ruang pertemuan'" required>
-                            <input id="location" type="text" name="location" value="{{ old('location', $session->location ?? ($session->format === 'offline' ? 'Ruang Rapat Klaten Shelter 89' : '')) }}" required class="input" placeholder="{{ $session->format === 'online' ? 'https://meet…' : '' }}">
+                            <input id="location" type="text" name="location" value="{{ old('location', $session->location ?? ($session->format === 'offline' ? 'Ruang Rapat Klaten Shelter' : '')) }}" required class="input" placeholder="{{ $session->format === 'online' ? 'https://meet…' : '' }}">
                         </x-field>
                         <x-field name="notes" label="Catatan untuk member" class="sm:col-span-2">
                             <textarea id="notes" name="notes" rows="2" class="input">{{ old('notes', $session->notes) }}</textarea>

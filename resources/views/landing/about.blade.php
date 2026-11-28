@@ -3,7 +3,7 @@
 @section('title', 'Tentang Kami')
 
 @section('content')
-    <x-page-hero eyebrow="Arah Kelembagaan" title="Visi, misi, dan nilai bersama" description="Klaten Shelter 89 tumbuh dari semangat gotong royong warga Klaten — terbuka bagi kolaborasi, dikelola dengan integritas, dan berorientasi pada manfaat jangka panjang." />
+    <x-page-hero eyebrow="Arah Kelembagaan" title="Visi, misi, dan nilai bersama" description="Klaten Shelter tumbuh dari semangat gotong royong warga Klaten — terbuka bagi kolaborasi, dikelola dengan integritas, dan berorientasi pada manfaat jangka panjang." />
 
     {{-- Visi & Misi --}}
     <section class="py-20">

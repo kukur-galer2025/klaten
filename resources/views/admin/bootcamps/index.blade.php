@@ -13,7 +13,7 @@
 
     @if ($bootcamps->isEmpty())
         <div class="card mt-6">
-            <x-empty-state icon="academic" title="Belum ada bootcamp" description="Rancang pelatihan pertama untuk member Klaten Shelter 89.">
+            <x-empty-state icon="academic" title="Belum ada bootcamp" description="Rancang pelatihan pertama untuk member Klaten Shelter.">
                 <a href="{{ route('admin.bootcamps.create') }}" class="btn btn-primary btn-sm">Buat bootcamp</a>
             </x-empty-state>
         </div>

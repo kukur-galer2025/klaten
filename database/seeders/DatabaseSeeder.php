@@ -80,7 +80,7 @@ class DatabaseSeeder extends Seeder
                 'start_time' => '08:00:00',
                 'end_time' => '17:00:00',
                 'format' => 'offline',
-                'location' => 'Klaten Shelter 89, Jakarta',
+                'location' => 'Klaten Shelter, Jakarta',
                 'max_participants' => 30,
                 'is_free' => true,
                 'fee' => 0,

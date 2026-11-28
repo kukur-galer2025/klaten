@@ -11,7 +11,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\SoftDeletes;
 
 /**
- * A member of the Klaten Shelter 89 network: mentor, volunteer (relawan) or partner (mitra).
+ * A member of the Klaten Shelter network: mentor, volunteer (relawan) or partner (mitra).
  */
 class NetworkProfile extends Model
 {

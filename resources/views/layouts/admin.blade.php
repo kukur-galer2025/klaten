@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'Dashboard') · Admin Klaten Shelter 89</title>
+    <title>@yield('title', 'Dashboard') · Admin Klaten Shelter</title>
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -61,7 +61,7 @@
         <div class="relative flex items-center gap-3 border-b border-white/10 px-6 py-5">
             <x-brand-mark class="h-10 w-10" />
             <div>
-                <div class="text-sm font-extrabold text-white">Klaten Shelter <span class="text-gold-400">89</span></div>
+                <div class="text-sm font-extrabold text-white">Klaten <span class="text-gold-400">Shelter</span></div>
                 <div class="text-[11px] font-medium text-navy-300">Panel Pengelola</div>
             </div>
             <button @click="mobileOpen = false" class="ml-auto text-navy-300 hover:text-white lg:hidden" aria-label="Tutup menu"><x-icon name="x" class="h-5 w-5" /></button>

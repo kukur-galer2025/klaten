@@ -54,7 +54,7 @@ class LoginRequest extends FormRequest
             Auth::guard('web')->logout();
 
             throw ValidationException::withMessages([
-                'email' => 'Akun Anda dinonaktifkan. Silakan hubungi pengurus Klaten Shelter 89.',
+                'email' => 'Akun Anda dinonaktifkan. Silakan hubungi pengurus Klaten Shelter.',
             ]);
         }
 

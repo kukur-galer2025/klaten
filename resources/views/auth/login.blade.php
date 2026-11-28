@@ -2,7 +2,7 @@
     <div class="mb-8">
         <p class="eyebrow">Selamat datang kembali</p>
         <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-navy-900">Masuk ke akun Anda</h1>
-        <p class="mt-2 text-sm text-navy-400">Akses layanan member atau panel pengelola Klaten Shelter 89.</p>
+        <p class="mt-2 text-sm text-navy-400">Akses layanan member atau panel pengelola Klaten Shelter.</p>
     </div>
 
     @if (session('status'))

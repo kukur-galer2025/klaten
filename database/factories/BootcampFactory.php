@@ -29,7 +29,7 @@ class BootcampFactory extends Factory
             'start_date' => today()->addWeeks(2)->toDateString(),
             'end_date' => today()->addWeeks(2)->addDay()->toDateString(),
             'format' => 'offline',
-            'location' => 'Klaten Shelter 89, Jakarta',
+            'location' => 'Klaten Shelter, Jakarta',
             'max_participants' => 20,
             'fee' => 0,
             'is_free' => true,

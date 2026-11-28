@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'Dashboard') · Member Klaten Shelter 89</title>
+    <title>@yield('title', 'Dashboard') · Member Klaten Shelter</title>
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -31,7 +31,7 @@
             <div class="flex h-16 items-center justify-between gap-4">
                 <a href="{{ route('home') }}" class="flex items-center gap-3">
                     <x-brand-mark class="h-9 w-9" />
-                    <span class="text-sm font-extrabold tracking-tight text-white">Klaten Shelter <span class="text-gold-400">89</span></span>
+                    <span class="text-sm font-extrabold tracking-tight text-white">Klaten <span class="text-gold-400">Shelter</span></span>
                 </a>
 
                 <div x-data="{ open: false }" class="relative">
@@ -75,7 +75,7 @@
                     <x-icon name="id" class="mt-0.5 h-5 w-5 flex-shrink-0 text-gold-700" />
                     <div>
                         <p class="font-bold text-navy-900">Lengkapi data keanggotaan Anda</p>
-                        <p class="text-sm text-navy-500">Data diri diperlukan untuk verifikasi sebelum memakai layanan Klaten Shelter 89.</p>
+                        <p class="text-sm text-navy-500">Data diri diperlukan untuk verifikasi sebelum memakai layanan Klaten Shelter.</p>
                     </div>
                 </div>
                 <a href="{{ route('member.profile.edit') }}" class="btn btn-primary">Lengkapi Sekarang</a>
@@ -110,7 +110,7 @@
     </div>
 
     <footer class="container-page pb-10 pt-4 text-center text-xs text-navy-300">
-        Klaten Shelter 89 · Saling Membantu · Bertumbuh · Berkarya
+        Klaten Shelter · Saling Membantu · Bertumbuh · Berkarya
     </footer>
 </body>
 </html>

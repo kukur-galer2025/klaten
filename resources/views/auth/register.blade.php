@@ -57,7 +57,7 @@
         <x-field name="data_consent">
             <label class="flex items-start gap-3 rounded-xl border border-navy-100 bg-white p-4 text-sm text-navy-600">
                 <input type="checkbox" name="data_consent" value="1" class="checkbox mt-0.5" @checked(old('data_consent'))>
-                <span>Saya menyetujui data diri saya digunakan oleh Klaten Shelter 89 untuk keperluan verifikasi, layanan, dan keamanan penghuni, serta tidak dibagikan kepada pihak lain tanpa persetujuan saya.</span>
+                <span>Saya menyetujui data diri saya digunakan oleh Klaten Shelter untuk keperluan verifikasi, layanan, dan keamanan penghuni, serta tidak dibagikan kepada pihak lain tanpa persetujuan saya.</span>
             </label>
         </x-field>
 
